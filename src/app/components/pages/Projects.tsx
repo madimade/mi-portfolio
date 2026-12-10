@@ -151,6 +151,30 @@ const projects = [
      demo: "https://my-cafe-theta.vercel.app/",
      featured: false,
     },
+  {
+     id: 12,
+     title: "Ratotoil Fine Dining",
+     description:
+       "A fine-dining restaurant experience featuring a curated seasonal menu, signature dishes, table reservations, and online ordering.",
+     tech: ["React", "CSS3", "JavaScript"],
+     category: "React",
+     gradient: "135deg, #d6a85f22, #7a3e2f22",
+     github: "https://ratotoil-table-and-taste.lovable.app/",
+     demo: "https://ratotoil-table-and-taste.lovable.app/",
+     featured: false,
+  },
+  {
+     id: 13,
+     title: "NOVACARE Hospital",
+     description:
+       "A modern hospital website focused on accessible healthcare information and a thoughtful, patient-centered experience.",
+     tech: ["React", "CSS3", "JavaScript"],
+     category: "React",
+     gradient: "135deg, #38bdf822, #34d39922",
+     github: "https://novacare-hospital-gilt.vercel.app/",
+     demo: "https://novacare-hospital-gilt.vercel.app/",
+     featured: false,
+  },
   ];
 
 const filters = ["All", "PHP", "WordPress", "React", "Frontend"];
